@@ -1,0 +1,38 @@
+{
+    "version": "0.16.6",
+    "description": "Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode",
+    "homepage": "https://github.com/ManofJELLO/fishsticks-and-custard",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ManofJELLO/fishsticks-and-custard/releases/download/v0.16.6/FishsticksAndCustard-0.16.6-windows-x64.zip",
+            "hash": "ba4249cbf956658c1001885d31de70f5a49104ec4672b34b3ba8bb46a2c7a8b0"
+        }
+    },
+    "extract_dir": "FishsticksAndCustard",
+    "bin": [
+        "fsc.exe",
+        "fscd.exe"
+    ],
+    "shortcuts": [
+        [
+            "fscd.exe",
+            "Fishsticks & Custard"
+        ]
+    ],
+    "notes": [
+        "Download the speech models (about 900 MB) with: fsc fetch-models",
+        "Then open Fishsticks & Custard from the Start menu. Quit it from the tray before `scoop update`."
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ManofJELLO/fishsticks-and-custard/releases/download/v$version/FishsticksAndCustard-$version-windows-x64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
