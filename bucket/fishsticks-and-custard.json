@@ -1,12 +1,12 @@
 {
-    "version": "0.27.0",
+    "version": "0.28.0",
     "description": "Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode",
     "homepage": "https://github.com/ManofJELLO/fishsticks-and-custard",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ManofJELLO/fishsticks-and-custard/releases/download/v0.27.0/FishsticksAndCustard-0.27.0-windows-x64.zip",
-            "hash": "03bf7e427852fa05e61965b8df7c7d01369c79ff2158efd56e0924790abda0d1"
+            "url": "https://github.com/ManofJELLO/fishsticks-and-custard/releases/download/v0.28.0/FishsticksAndCustard-0.28.0-windows-x64.zip",
+            "hash": "a42941fd12301e3f7a87a792f52772572879a62734efc7ad48cdb31ca6f32446"
         }
     },
     "extract_dir": "FishsticksAndCustard",
