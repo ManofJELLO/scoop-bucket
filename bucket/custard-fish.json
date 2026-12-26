@@ -1,12 +1,12 @@
 {
-    "version": "0.35.0",
+    "version": "0.36.0",
     "description": "Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode",
     "homepage": "https://github.com/ManofJELLO/custard-fish",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ManofJELLO/custard-fish/releases/download/v0.35.0/CustardFish-0.35.0-windows-x64.zip",
-            "hash": "0f49992a39bd2ae0f00704d51ae541fb8b81d26f5c45e26114c542b11fe81f6d"
+            "url": "https://github.com/ManofJELLO/custard-fish/releases/download/v0.36.0/CustardFish-0.36.0-windows-x64.zip",
+            "hash": "62ba222295e50084e0f70f426de241e0865a9622b68fda1f15711aa7afa02f57"
         }
     },
     "extract_dir": "CustardFish",
