@@ -4,11 +4,14 @@
 
 ```powershell
 scoop bucket add manofjello https://github.com/ManofJELLO/scoop-bucket
-scoop install manofjello/fishsticks-and-custard
+scoop install manofjello/custard-fish
 ```
 
 | Package | What it is |
 |---|---|
-| [fishsticks-and-custard](https://github.com/ManofJELLO/fishsticks-and-custard) | Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode |
+| [custard-fish](https://github.com/ManofJELLO/custard-fish) | Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode |
 
-Quit Fishsticks & Custard from its tray icon before `scoop update fishsticks-and-custard`.
+Quit Custard Fish from its tray icon before `scoop update custard-fish`.
+
+It was called Fishsticks & Custard up to 0.31. If you installed it as `fishsticks-and-custard`,
+`scoop update fishsticks-and-custard` still updates it.
