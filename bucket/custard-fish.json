@@ -1,0 +1,38 @@
+{
+    "version": "0.32.0",
+    "description": "Voice assistant in the tray for Claude, Codex, Antigravity or OpenCode",
+    "homepage": "https://github.com/ManofJELLO/custard-fish",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ManofJELLO/custard-fish/releases/download/v0.32.0/CustardFish-0.32.0-windows-x64.zip",
+            "hash": "85c4386e23ba98740c5c0f3d5a3bd512945e5224c72f1523114d10e7ef509cce"
+        }
+    },
+    "extract_dir": "CustardFish",
+    "bin": [
+        "fsc.exe",
+        "fscd.exe"
+    ],
+    "shortcuts": [
+        [
+            "fscd.exe",
+            "Custard Fish"
+        ]
+    ],
+    "notes": [
+        "Download the speech models (about 1 GB) with: fsc fetch-models",
+        "Then open Custard Fish from the Start menu. Quit it from the tray before `scoop update`."
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ManofJELLO/custard-fish/releases/download/v$version/CustardFish-$version-windows-x64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
